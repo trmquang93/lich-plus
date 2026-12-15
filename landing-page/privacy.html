@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Privacy Policy for Lich Viet - Vietnamese Lunar Calendar app. Learn how we collect, use, and protect your data.">
+    <meta name="description" content="Privacy Policy for Lich+ (Lịch Việt) - Vietnamese Lunar Calendar app for iPhone, iPad and Android. Learn how we collect, use, and protect your data.">
     <meta name="robots" content="noindex">
 
-    <title>Privacy Policy - Lich Viet</title>
+    <title>Privacy Policy - Lich+</title>
 
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="images/favicon.png">
@@ -63,13 +63,14 @@
         <div class="container">
             <div class="legal-header">
                 <h1 class="legal-title">Privacy Policy</h1>
-                <p class="legal-updated">Last updated: September 2025</p>
+                <p class="legal-updated">Last updated: December 2026</p>
             </div>
 
             <div class="legal-content">
                 <section class="legal-section">
                     <h2>Introduction</h2>
-                    <p>Welcome to Lich Viet ("we," "our," or "us"). We are committed to protecting your privacy and ensuring you have a positive experience when using our Vietnamese lunar calendar application. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application.</p>
+                    <p>Welcome to Lich+ (Lịch Việt) ("we," "our," or "us"). We are committed to protecting your privacy and ensuring you have a positive experience when using our Vietnamese lunar calendar application. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application, version 1.1.0 and later, on iPhone and iPad (iOS) and on Android.</p>
+                    <p>In short: your calendar, tasks and profile stay on your device. The iPhone and iPad app also sends anonymous usage and crash data to Google Firebase, and sends the details you enter to generate an AI greeting when you tap the button for it. The Android app has no analytics, no crash reporting and no AI greeting. Details are below.</p>
                 </section>
 
                 <section class="legal-section">
@@ -78,33 +79,78 @@
                     <ul>
                         <li><strong>Calendar Events:</strong> Event titles, descriptions, dates, times, and recurrence settings you create within the app</li>
                         <li><strong>Tasks:</strong> Task details, due dates, categories, and completion status</li>
-                        <li><strong>Preferences:</strong> App settings, language preferences, and notification configurations</li>
+                        <li><strong>Profile and giỗ details (optional):</strong> Your name, address and family details, and the relatives and giỗ (death anniversary) dates you add, used for văn khấn texts and giỗ reminders</li>
+                        <li><strong>Preferences:</strong> App settings, language preferences, birth year (if you enter it), and notification configurations</li>
                     </ul>
+                    <p>This information is stored on your device. It is not sent to us, except for the details you type into the AI greeting form on iPhone and iPad, as described under "AI Greeting" below.</p>
 
                     <h3>Information Collected Automatically</h3>
                     <ul>
-                        <li><strong>Device Information:</strong> Device type, operating system version, and app version/build number</li>
-                        <li><strong>Usage Analytics:</strong> Which app screens you open and which product features you use (for example, calendar, timeline, settings, văn khấn library). We log feature identifiers only — not the content you view or enter.</li>
-                        <li><strong>Crash Reports:</strong> Anonymous crash diagnostics (stack traces, device/OS metadata) via Firebase Crashlytics to help us fix bugs</li>
+                        <li><strong>iPhone and iPad:</strong> app version and build number, anonymous usage analytics and crash reports, as described under "Analytics and Crash Reports" below</li>
+                        <li><strong>Android:</strong> nothing. The Android app does not collect usage analytics or crash reports and does not send any data about you to us.</li>
                     </ul>
-                    <p><strong>What we do not collect in analytics or crash reports:</strong> calendar event titles, notes, task descriptions, giỗ/ancestor names, greeting text, văn khấn text, or other private content you enter in the app. Calendar and task data stays on your device unless you choose to sync with a third-party calendar service.</p>
+                    <p><strong>What we do not collect:</strong> calendar event titles, notes, task descriptions, giỗ/ancestor names, văn khấn text, or other private content you enter in the app are never part of analytics or crash reports. Calendar, task and profile data stays on your device unless you choose to sync with a third-party calendar service or, on iPhone and iPad, use the AI greeting feature.</p>
+                </section>
+
+                <section class="legal-section">
+                    <h2>Analytics and Crash Reports (iPhone and iPad)</h2>
+                    <p>The iPhone and iPad app uses Google Firebase Analytics and Firebase Crashlytics. They are not part of the Android app.</p>
+                    <ul>
+                        <li><strong>Usage events:</strong> a short, fixed list of events: a screen was opened (screen name from a fixed list, such as calendar, timeline or settings), a feature was used (a feature identifier), the app was opened, whether you allowed notifications or turned reminders on, and which widget type was added. Event values come from a fixed list; the app does not send free text.</li>
+                        <li><strong>App version:</strong> the app version and build number are attached to events and crash reports.</li>
+                        <li><strong>Crash and diagnostic data:</strong> if the app crashes, Crashlytics receives crash diagnostics such as stack traces and device and operating system information, to help us fix bugs.</li>
+                        <li><strong>Firebase installation ID:</strong> Firebase creates a random identifier for each app installation to tell installations apart. It is not your name, email or Apple ID.</li>
+                    </ul>
+                    <p>The app has no account or sign-in of its own, so this data is not linked to your identity. We do not use the advertising identifier (IDFA), we do not show ads, and we do not track you across other companies' apps or websites. Google processes this data under <a href="https://firebase.google.com/support/privacy" class="legal-link" target="_blank" rel="noopener">Firebase's privacy information</a>.</p>
+                </section>
+
+                <section class="legal-section">
+                    <h2>AI Greeting (iPhone and iPad)</h2>
+                    <p>The AI greeting feature writes a greeting text for you. It runs only when you tap the button to generate a greeting.</p>
+                    <ul>
+                        <li><strong>What is sent:</strong> the recipient type, tone, occasion, the current calendar year, the language, and any recipient name and extra notes you typed into the form. Nothing else from the app is included. Please do not type sensitive information into those fields.</li>
+                        <li><strong>Where it goes:</strong> to our server (a Supabase-hosted function), which uses an AI model to write the text and returns it to the app. The app signs in to that server anonymously with a random identifier created for your installation, kept in the iOS Keychain on your device. There is no account, and we do not ask for your name or email.</li>
+                        <li><strong>If it fails or you are offline:</strong> the app shows a built-in sample greeting instead.</li>
+                    </ul>
+                    <p>If you never tap the button, nothing is sent. The AI greeting is not available on Android.</p>
+                </section>
+
+                <section class="legal-section">
+                    <h2>Lich+ for Android</h2>
+                    <p>The Android app (version 1.1.0 and later) keeps your data on your device. It has no Firebase, no analytics, no crash reporting, no AI greeting and no widgets, and it has no account or sign-in. It asks for these Android permissions:</p>
+                    <ul>
+                        <li><strong>Calendar (read and write):</strong> to show and save events in your device calendar</li>
+                        <li><strong>Internet:</strong> to download the ICS calendar feeds you add, and the built-in holiday feed if you turn it on</li>
+                        <li><strong>Notifications:</strong> to show the reminders you set</li>
+                        <li><strong>Receive boot completed:</strong> to set your reminders again after the device restarts</li>
+                    </ul>
                 </section>
 
                 <section class="legal-section">
                     <h2>Calendar Sync & Third-Party Services</h2>
-                    <p>Lich Viet offers integration with external calendar services. When you enable these integrations:</p>
+                    <p>Lich+ offers integration with external calendar services. When you enable these integrations:</p>
 
-                    <h3>Apple Calendar</h3>
+                    <h3>Apple Calendar (iPhone and iPad)</h3>
                     <p>When syncing with Apple Calendar, we access your calendar data through Apple's EventKit framework. This data remains on your device and syncs through Apple's iCloud infrastructure according to Apple's privacy policies.</p>
 
-                    <h3>Google Calendar</h3>
+                    <h3>Device Calendar (Android)</h3>
+                    <p>On Android the app reads and writes events in the calendars on your device, using the calendar permission you grant. This data stays on your device and is handled by your calendar provider according to its own privacy policy. Google Calendar and Microsoft Outlook sign-in are not available in the Android app.</p>
+
+                    <h3>Google Calendar (iPhone and iPad)</h3>
                     <p>If you connect Google Calendar, we use Google's Calendar API to read and write calendar events. We access only the calendars you explicitly authorize. Google's privacy policy governs how Google handles your data.</p>
 
-                    <h3>Microsoft Outlook Calendar</h3>
+                    <h3>Microsoft Outlook Calendar (iPhone and iPad)</h3>
                     <p>Microsoft Calendar integration uses Microsoft Graph API. We access only authorized calendar data. Microsoft's privacy policy applies to data processed by Microsoft.</p>
 
                     <h3>ICS Calendar Feeds</h3>
-                    <p>ICS feeds are read-only subscriptions. We fetch and parse calendar data from URLs you provide but do not modify the source calendars.</p>
+                    <p>ICS feeds are read-only subscriptions. Your device downloads the feed directly from the URL you provide, so the host of that URL can see your IP address; the data does not pass through our servers. We do not modify the source calendars. This works on iPhone, iPad and Android; on Android it uses the internet permission.</p>
+                    <p>The app lists a built-in Vietnam public-holiday feed, hosted by officeholidays.com. It is off on a new installation. If you turn it on, or it was already on in an earlier version of the app, your device downloads it in the same way.</p>
+
+                    <h3>Notifications</h3>
+                    <p>Reminders are scheduled on your device as local notifications. The app asks for notification permission when you choose to allow reminders, and reminder content is not sent to us. On Android, the app also asks to restart your reminders after the device reboots.</p>
+
+                    <h3>Widgets (iPhone and iPad)</h3>
+                    <p>Home Screen widgets and the festival countdown on the Lock Screen show public calendar information (lunar date, festivals, lucky hours). They do not show your tasks, profile or giỗ details. There are no widgets in the Android app.</p>
                 </section>
 
                 <section class="legal-section">
@@ -115,14 +161,15 @@
                         <li>Sync your events across connected calendar services</li>
                         <li>Calculate and display Vietnamese lunar calendar dates and astrological information</li>
                         <li>Send notifications and reminders you configure</li>
-                        <li>Improve app performance and fix bugs through anonymous crash reporting</li>
-                        <li>Understand which product features are used (screen and feature identifiers only) to guide development</li>
+                        <li>On iPhone and iPad, improve app performance and fix bugs through anonymous crash reporting</li>
+                        <li>On iPhone and iPad, understand which screens and features are used (screen and feature identifiers only) to guide development</li>
+                        <li>On iPhone and iPad, write the greeting text you ask for with the AI greeting feature</li>
                     </ul>
                 </section>
 
                 <section class="legal-section">
                     <h2>Data Storage & Security</h2>
-                    <p>Your calendar and task data is stored locally on your device using Apple's SwiftData framework. Data synchronized with third-party calendar services is transmitted securely using HTTPS encryption.</p>
+                    <p>Your calendar, task and profile data is stored locally on your device, in the app's private storage. Data synchronized with third-party calendar services is transmitted securely using HTTPS encryption. If you use your device's backup (iCloud Backup on iPhone and iPad, or Android's backup to your Google account), app data may be included in that backup, under Apple's or Google's own policies.</p>
                     <p>We implement appropriate technical and organizational measures to protect your personal information against unauthorized access, alteration, disclosure, or destruction.</p>
                 </section>
 
@@ -131,9 +178,9 @@
                     <p>We do not sell, trade, or rent your personal information to third parties. We may share information only:</p>
                     <ul>
                         <li>With calendar services you explicitly connect (Google, Microsoft, Apple)</li>
-                        <li>With Google Firebase for privacy-safe analytics and crash reporting as described above</li>
+                        <li>With Google Firebase for anonymous analytics and crash reporting on iPhone and iPad, as described above</li>
+                        <li>With our server provider and an AI model, when you use the AI greeting feature on iPhone and iPad, as described above</li>
                         <li>When required by law or to protect our legal rights</li>
-                        <li>With service providers who assist in app operations under strict confidentiality agreements</li>
                     </ul>
                 </section>
 
@@ -143,14 +190,14 @@
                     <ul>
                         <li><strong>Access:</strong> Request a copy of your personal data</li>
                         <li><strong>Correction:</strong> Update or correct inaccurate data</li>
-                        <li><strong>Deletion:</strong> Delete your data by uninstalling the app or disconnecting synced services</li>
+                        <li><strong>Deletion:</strong> Delete the data stored on your device by uninstalling the app or disconnecting synced services</li>
                         <li><strong>Revoke Access:</strong> Disconnect third-party calendar integrations at any time through the app's settings</li>
                     </ul>
                 </section>
 
                 <section class="legal-section">
                     <h2>Children's Privacy</h2>
-                    <p>Lich Viet is not intended for children under 13 years of age. We do not knowingly collect personal information from children under 13.</p>
+                    <p>Lich+ is not intended for children under 13 years of age. We do not knowingly collect personal information from children under 13.</p>
                 </section>
 
                 <section class="legal-section">
